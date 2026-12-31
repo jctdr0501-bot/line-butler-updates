@@ -1,0 +1,18 @@
+{
+  "version": "1.1.0",
+  "notes": "新增線上更新：狀態頁檢查/立即更新、簽章驗證、失敗自動回滾，config 保留。",
+  "platforms": {
+    "linux": {
+      "file": "butler-v1.1.0-linux-arm64.zip",
+      "sha256": "50f3c575b1dfe4080147db629e58a5b7f24a2c60ff04feec181b2388ce1a6528",
+      "size": 2649940,
+      "signature": "thLJiWmCktpMd5VJ8o2Cy9Vmp2I7RDWgfFgaRbKlHD/t2kHaWNbgEp8x98Us2WWB5h3PODKZfen6NOxzpoTaDw=="
+    },
+    "windows": {
+      "file": "butler-v1.1.0-windows.zip",
+      "sha256": "4be4b2aa9c05548c8e2ebe3522b07f89a6cd042e416323c4591d77e1fdfe6910",
+      "size": 2963947,
+      "signature": "gHM/gHMdukAq0CT/Bx5uyFvsfS+A5rzaKt1p7pdxSFIvadz1NVaDcqUFM1ehfIH/8sXmde7BKQ819WdNwUtSAg=="
+    }
+  }
+}
