@@ -1,18 +1,18 @@
 {
-  "version": "1.4.3",
-  "notes": "冷氣改三菱重工 WF-RAC 原廠模組直連：冷氣問答與控制（開關/模式/溫度）走原廠實體，P3 不再控制；家裡狀況排版照定案不動",
+  "version": "1.4.4",
+  "notes": "家裡狀況照定案排版：掃地機器人電量同行、狀態換行縮排；日立除濕機照真實狀態顯示，不誤報離線",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.3-linux-arm64.zip",
-      "sha256": "0bd732abe739ab4a3b85e5963fcaa9740b9c9cbf8e14e6d3c72ff06297a99240",
-      "size": 2917556,
-      "signature": "W805KLLrapT4K/iE38vz18tanzUlBQGcv8dyCp9P6MwyrHEkc8wlnf212pkqCOUEkFaqmRclPuMAHbPXp9BBDA=="
+      "file": "butler-v1.4.4-linux-arm64.zip",
+      "sha256": "76276970dfdf04584cc8d698e2c8dc4f6f60eaa18f65e248a88fe8edfc13fb6a",
+      "size": 2799328,
+      "signature": "V20sFf9edCKoY+aqSFbZm0fnfc+bFviCThJ1RA2K54DSM9LUQoPwnD0oXyCVfrPC2X7xZfoh9MPVwtsTcLQNAA=="
     },
     "windows": {
-      "file": "butler-v1.4.3-windows.zip",
-      "sha256": "a981c185a6351b3e310b876a5a084414f6628a6f2b512f740030e6a911a59455",
-      "size": 3248108,
-      "signature": "086+Zkj97+25WobHp8xZwFejymwoTi2ZoJBLbyLsEVrFEsRReibuXvEVPy+8ROoc5YrbRFKkSaIpSSa9Q4l+Dg=="
+      "file": "butler-v1.4.4-windows.zip",
+      "sha256": "86082a58c801673bad2ab5ee0eaa4dbbc5b897f2a55bd41fc2ebdd0faa10b6c3",
+      "size": 3100811,
+      "signature": "+QhfAhmJma+LrWdkPefr3VYKoKD4UPPOxXmCWU7q7xDwSrlE/nClrlmBFJkUEnlwl7LbKgVRTqJ/pL10WCmQDg=="
     }
   }
 }
