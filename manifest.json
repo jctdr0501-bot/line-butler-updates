@@ -1,18 +1,18 @@
 {
-  "version": "1.1.0",
-  "notes": "新增線上更新：狀態頁檢查/立即更新、簽章驗證、失敗自動回滾，config 保留。",
+  "version": "1.2.0",
+  "notes": "三格圖文選單（家裡狀況/全屋關燈/掃地機器人清掃切換）＋主動推播（門沒鎖/水滿/乾衣洗衣完成/掃地每日/煙霧天然氣警報/門鎖低電量，額度保護）＋掃地自然說法＋我家狀態同義＋標點忽略＋窗簾百分比判讀＋JJPRO與兒童鎖排除。圖文選單需 Worker 部署新版後在狀態頁按建立。",
   "platforms": {
     "linux": {
-      "file": "butler-v1.1.0-linux-arm64.zip",
-      "sha256": "50f3c575b1dfe4080147db629e58a5b7f24a2c60ff04feec181b2388ce1a6528",
-      "size": 2649940,
-      "signature": "thLJiWmCktpMd5VJ8o2Cy9Vmp2I7RDWgfFgaRbKlHD/t2kHaWNbgEp8x98Us2WWB5h3PODKZfen6NOxzpoTaDw=="
+      "file": "butler-v1.2.0-linux-arm64.zip",
+      "sha256": "fcbb6f3711a567a1761604321c16a4e0ba9f020c02c2cb0cc9ea5e8cfa6544cd",
+      "size": 2805742,
+      "signature": "W+pJrfSeWDT7A66N+/ZaGxF3t8vdU4u1KDKkMDqWuT4zto9JyykjKCKwqDN5ADJwjbf84xGY3RG8To2JJnIFDQ=="
     },
     "windows": {
-      "file": "butler-v1.1.0-windows.zip",
-      "sha256": "4be4b2aa9c05548c8e2ebe3522b07f89a6cd042e416323c4591d77e1fdfe6910",
-      "size": 2963947,
-      "signature": "gHM/gHMdukAq0CT/Bx5uyFvsfS+A5rzaKt1p7pdxSFIvadz1NVaDcqUFM1ehfIH/8sXmde7BKQ819WdNwUtSAg=="
+      "file": "butler-v1.2.0-windows.zip",
+      "sha256": "7b201faf0ed72941ae0cc285ecf5d48d8c06aca907f3accb4e507631c27ddeaa",
+      "size": 3125309,
+      "signature": "HbF7OXJpG+pHJNAI84Iwd7BG6c+VRJWXJ52nq9dqoWEyl/udiduQcOcxPVTZ5YbhAim/sZ4Xubp4UJAwixNNDA=="
     }
   }
 }
