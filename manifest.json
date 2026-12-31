@@ -1,18 +1,18 @@
 {
-  "version": "1.3.0",
-  "notes": "家裡狀況每房先溫濕度再窗簾；新增淨水器 TDS/濾芯壽命（家裡狀況一行，也可直接問「淨水器/TDS多少/濾芯還剩多少」，只查不開關，濾芯只認壽命%不串流量、離線明說）；後陽台 JJPRO 除濕機排除補型號 JPD02，改名也擋得住。",
+  "version": "1.4.0",
+  "notes": "線上更新改預設自動（未設定也自動安裝，明確設 auto_update:false 才手動）；洗衣完成主動推播：監看 HA「洗衣中/衣服洗好了」訊號，運轉滿 5 分鐘後洗好了持續 5 分鐘或洗衣中停 10 分鐘才推播一次「衣服洗好了」，防抖不重複、開機狀態不明不亂推、沿用推播額度上限；家裡狀況維持先溫濕度再窗簾、JJPRO 排除、淨水器 TDS/濾芯一行。",
   "platforms": {
     "linux": {
-      "file": "butler-v1.3.0-linux-arm64.zip",
-      "sha256": "d94ff953ec7313ae4f43d4a0105b1e4751b886a115f3c189eb0a3467b5da08a8",
-      "size": 2898797,
-      "signature": "ghO0yeb29SPmcuJBUdlRz51QTiuHxnpNReAtvNgEDcH7LNLoI6VOJf7funPuPQgAT+ugBuT4LG7TqzXueY8/AQ=="
+      "file": "butler-v1.4.0-linux-arm64.zip",
+      "sha256": "f1df06a107ed322c9c471de14db05cc9b90682d789ee693be9301da2fccca9fa",
+      "size": 2901569,
+      "signature": "1OB5bmkhMAG6VVFkYIu05k0Ic/kSAdeFqjUc+6iQh6WHBj6Dvq50V8Ok5VXLdmJzqcgi3GLjTqEs2m9Mj8MiBg=="
     },
     "windows": {
-      "file": "butler-v1.3.0-windows.zip",
-      "sha256": "74b3e678fd86e93dfe2abc537dfce7fd400ab3fed43053260ec5e44e9b51133f",
-      "size": 3227220,
-      "signature": "rK6cv0ncs80aEoWZlIigJ5mAnJAToAhfxl33jS8Yf5nBqXpe9IfPq04abGEDpa4ZSXN65Mo4BBksRdJin2DtBA=="
+      "file": "butler-v1.4.0-windows.zip",
+      "sha256": "adb65b1a041a6fbc54b3f90a3ca7ed27fffed1ceeffdae296e0ff7e0923107f3",
+      "size": 3231403,
+      "signature": "wumnrvpphsZW0nKxfpI5Ev5mb2sx27+1kKpMXG5PVNRVSo+R/hLJPSLze9CRYphMuJK/MFv0+8zP2wOFa+GRBg=="
     }
   }
 }
