@@ -1,18 +1,18 @@
 {
-  "version": "1.4.1",
-  "notes": "三格圖文選單啟動自動建立；家裡狀況崁燈合併、掃地機繁體、溫濕度一位小數、排除舊電視燈帶",
+  "version": "1.4.2",
+  "notes": "家裡狀況照定案排版重排；濕度一位小數加%；掃地機改中文名；洗衣洗好主動推播",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.1-linux-arm64.zip",
-      "sha256": "9892371ec6cc9ddfb2a26eb2bedab6ac80db30b600fe3791365e325359d3b171",
-      "size": 2910271,
-      "signature": "66UH5O5sHlTOdkoWfI3YVEW42SmeDa1MrehxjKpCjsh7BsvL9aTe5RcSjvf6W2nnnamBgBWOtDEsx0CIj78iAg=="
+      "file": "butler-v1.4.2-linux-arm64.zip",
+      "sha256": "300ed013e5f2bdebe10b78d6444baecb6c601f514f4a5a71a76732c7abd675f5",
+      "size": 2910725,
+      "signature": "IdG261JHpw5LBPT2g3rbC21lU0c4YDNEkFgD9F7Ey74SbiMiuysBf3p0QzAoKpZ5fVJcsfis6wiH2MDkElkQBg=="
     },
     "windows": {
-      "file": "butler-v1.4.1-windows.zip",
-      "sha256": "d9314f950c9e79a74dca082a43c83f2b1296bb2e5fbcc7f8737ee81103b9d0b6",
-      "size": 3243418,
-      "signature": "3UhHXIkPZr7qg+wP1/vrpndHpiDb5zscQNhajHpLljSrvk1HPodLxkyOJKHH7iwv/QhzCIIQmeC2+lrkvXTHBg=="
+      "file": "butler-v1.4.2-windows.zip",
+      "sha256": "4f3044251af82fb6087542b95fedbed63953bb8d188b0e937980e329bc743e78",
+      "size": 3243898,
+      "signature": "esgSH76A6m+OvWc927K6XHPuljWP4rysosvdSdGwQ0feVwhii0SXAL98pf7IbUBADGuh12yw8crKyHlqrS6DCQ=="
     }
   }
 }
