@@ -1,18 +1,18 @@
 {
-  "version": "1.2.0",
-  "notes": "三格圖文選單（家裡狀況/全屋關燈/掃地機器人清掃切換）＋主動推播（門沒鎖/水滿/乾衣洗衣完成/掃地每日/煙霧天然氣警報/門鎖低電量，額度保護）＋掃地自然說法＋我家狀態同義＋標點忽略＋窗簾百分比判讀＋JJPRO與兒童鎖排除。圖文選單需 Worker 部署新版後在狀態頁按建立。",
+  "version": "1.3.0",
+  "notes": "家裡狀況每房先溫濕度再窗簾；新增淨水器 TDS/濾芯壽命（家裡狀況一行，也可直接問「淨水器/TDS多少/濾芯還剩多少」，只查不開關，濾芯只認壽命%不串流量、離線明說）；後陽台 JJPRO 除濕機排除補型號 JPD02，改名也擋得住。",
   "platforms": {
     "linux": {
-      "file": "butler-v1.2.0-linux-arm64.zip",
-      "sha256": "fcbb6f3711a567a1761604321c16a4e0ba9f020c02c2cb0cc9ea5e8cfa6544cd",
-      "size": 2805742,
-      "signature": "W+pJrfSeWDT7A66N+/ZaGxF3t8vdU4u1KDKkMDqWuT4zto9JyykjKCKwqDN5ADJwjbf84xGY3RG8To2JJnIFDQ=="
+      "file": "butler-v1.3.0-linux-arm64.zip",
+      "sha256": "d94ff953ec7313ae4f43d4a0105b1e4751b886a115f3c189eb0a3467b5da08a8",
+      "size": 2898797,
+      "signature": "ghO0yeb29SPmcuJBUdlRz51QTiuHxnpNReAtvNgEDcH7LNLoI6VOJf7funPuPQgAT+ugBuT4LG7TqzXueY8/AQ=="
     },
     "windows": {
-      "file": "butler-v1.2.0-windows.zip",
-      "sha256": "7b201faf0ed72941ae0cc285ecf5d48d8c06aca907f3accb4e507631c27ddeaa",
-      "size": 3125309,
-      "signature": "HbF7OXJpG+pHJNAI84Iwd7BG6c+VRJWXJ52nq9dqoWEyl/udiduQcOcxPVTZ5YbhAim/sZ4Xubp4UJAwixNNDA=="
+      "file": "butler-v1.3.0-windows.zip",
+      "sha256": "74b3e678fd86e93dfe2abc537dfce7fd400ab3fed43053260ec5e44e9b51133f",
+      "size": 3227220,
+      "signature": "rK6cv0ncs80aEoWZlIigJ5mAnJAToAhfxl33jS8Yf5nBqXpe9IfPq04abGEDpa4ZSXN65Mo4BBksRdJin2DtBA=="
     }
   }
 }
