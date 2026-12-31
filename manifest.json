@@ -1,18 +1,18 @@
 {
-  "version": "1.4.0",
-  "notes": "線上更新改預設自動（未設定也自動安裝，明確設 auto_update:false 才手動）；洗衣完成主動推播：監看 HA「洗衣中/衣服洗好了」訊號，運轉滿 5 分鐘後洗好了持續 5 分鐘或洗衣中停 10 分鐘才推播一次「衣服洗好了」，防抖不重複、開機狀態不明不亂推、沿用推播額度上限；家裡狀況維持先溫濕度再窗簾、JJPRO 排除、淨水器 TDS/濾芯一行。",
+  "version": "1.4.1",
+  "notes": "三格圖文選單啟動自動建立；家裡狀況崁燈合併、掃地機繁體、溫濕度一位小數、排除舊電視燈帶",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.0-linux-arm64.zip",
-      "sha256": "f1df06a107ed322c9c471de14db05cc9b90682d789ee693be9301da2fccca9fa",
-      "size": 2901569,
-      "signature": "1OB5bmkhMAG6VVFkYIu05k0Ic/kSAdeFqjUc+6iQh6WHBj6Dvq50V8Ok5VXLdmJzqcgi3GLjTqEs2m9Mj8MiBg=="
+      "file": "butler-v1.4.1-linux-arm64.zip",
+      "sha256": "9892371ec6cc9ddfb2a26eb2bedab6ac80db30b600fe3791365e325359d3b171",
+      "size": 2910271,
+      "signature": "66UH5O5sHlTOdkoWfI3YVEW42SmeDa1MrehxjKpCjsh7BsvL9aTe5RcSjvf6W2nnnamBgBWOtDEsx0CIj78iAg=="
     },
     "windows": {
-      "file": "butler-v1.4.0-windows.zip",
-      "sha256": "adb65b1a041a6fbc54b3f90a3ca7ed27fffed1ceeffdae296e0ff7e0923107f3",
-      "size": 3231403,
-      "signature": "wumnrvpphsZW0nKxfpI5Ev5mb2sx27+1kKpMXG5PVNRVSo+R/hLJPSLze9CRYphMuJK/MFv0+8zP2wOFa+GRBg=="
+      "file": "butler-v1.4.1-windows.zip",
+      "sha256": "d9314f950c9e79a74dca082a43c83f2b1296bb2e5fbcc7f8737ee81103b9d0b6",
+      "size": 3243418,
+      "signature": "3UhHXIkPZr7qg+wP1/vrpndHpiDb5zscQNhajHpLljSrvk1HPodLxkyOJKHH7iwv/QhzCIIQmeC2+lrkvXTHBg=="
     }
   }
 }
