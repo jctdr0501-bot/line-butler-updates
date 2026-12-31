@@ -1,18 +1,18 @@
 {
-  "version": "1.4.2",
-  "notes": "家裡狀況照定案排版重排；濕度一位小數加%；掃地機改中文名；洗衣洗好主動推播",
+  "version": "1.4.3",
+  "notes": "冷氣改三菱重工 WF-RAC 原廠模組直連：冷氣問答與控制（開關/模式/溫度）走原廠實體，P3 不再控制；家裡狀況排版照定案不動",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.2-linux-arm64.zip",
-      "sha256": "300ed013e5f2bdebe10b78d6444baecb6c601f514f4a5a71a76732c7abd675f5",
-      "size": 2910725,
-      "signature": "IdG261JHpw5LBPT2g3rbC21lU0c4YDNEkFgD9F7Ey74SbiMiuysBf3p0QzAoKpZ5fVJcsfis6wiH2MDkElkQBg=="
+      "file": "butler-v1.4.3-linux-arm64.zip",
+      "sha256": "0bd732abe739ab4a3b85e5963fcaa9740b9c9cbf8e14e6d3c72ff06297a99240",
+      "size": 2917556,
+      "signature": "W805KLLrapT4K/iE38vz18tanzUlBQGcv8dyCp9P6MwyrHEkc8wlnf212pkqCOUEkFaqmRclPuMAHbPXp9BBDA=="
     },
     "windows": {
-      "file": "butler-v1.4.2-windows.zip",
-      "sha256": "4f3044251af82fb6087542b95fedbed63953bb8d188b0e937980e329bc743e78",
-      "size": 3243898,
-      "signature": "esgSH76A6m+OvWc927K6XHPuljWP4rysosvdSdGwQ0feVwhii0SXAL98pf7IbUBADGuh12yw8crKyHlqrS6DCQ=="
+      "file": "butler-v1.4.3-windows.zip",
+      "sha256": "a981c185a6351b3e310b876a5a084414f6628a6f2b512f740030e6a911a59455",
+      "size": 3248108,
+      "signature": "086+Zkj97+25WobHp8xZwFejymwoTi2ZoJBLbyLsEVrFEsRReibuXvEVPy+8ROoc5YrbRFKkSaIpSSa9Q4l+Dg=="
     }
   }
 }
