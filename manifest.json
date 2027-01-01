@@ -1,18 +1,18 @@
 {
-  "version": "1.4.9",
-  "notes": "自動化群組開關：預設放假跳過組6條統一開關（晚上關窗簾不動），LINE關掉/打開放假組與自然說法，AI群組意圖，自動化狀態加群組摘要；手動關群組不會自己恢復",
+  "version": "1.4.10",
+  "notes": "圖文選單換新圖：深藍底金色細線四格圖標，小幫手更新後自動重建選單換圖一次",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.9-linux-arm64.zip",
-      "sha256": "19f6e7679593e847344e047b74f8a8073ba2558703f5bdc42ec54e2fb72c4055",
-      "size": 3455954,
-      "signature": "0PnRVY457qIj1gOVzw18zWvDTvbywGwuAEWKVcHtomnJ0KqL/XlItaa5XPIej1gM65iTPHG6AWjcYL5v2QKuDg=="
+      "file": "butler-v1.4.10-linux-arm64.zip",
+      "sha256": "cdcab862683c676c1876d7927498a39dd50ad77a423196d005dfd859286c6234",
+      "size": 3682133,
+      "signature": "LbK1iEcl8z5cW2cmRSbVUdftm5EgQIrSFhlbYY+SasOl6NulYmlQcNXXeSneanFGdkhPwQVaLP/6BPcKjuNNAg=="
     },
     "windows": {
-      "file": "butler-v1.4.9-windows.zip",
-      "sha256": "fdeccb478e2b7f481c17d4313247a26f48b695dd105cbed9888511fe0c0c7bb2",
-      "size": 3915483,
-      "signature": "b9SOrZXnvUQVKsiNbL+Q5Bd42vNRsfohgdX+VhYk044s9GYmivUrplKRRS8WOMKaxaInyGpS+IWZ+wKyI1c3BQ=="
+      "file": "butler-v1.4.10-windows.zip",
+      "sha256": "819db47b2950a42fe571b838a8da26b5973d7eb78976eb2bd7e57ba22973545a",
+      "size": 4140249,
+      "signature": "qo4SOePnUrIb0Z/Bjntc+CbBWvyS+6AkE10+AGoYsi1yxMJG8FVaw/1qq2VcEpDvftqovBQ5fS01ja5XnZF6Aw=="
     }
   }
 }
