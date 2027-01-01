@@ -1,18 +1,18 @@
 {
-  "version": "1.4.4",
-  "notes": "家裡狀況照定案排版：掃地機器人電量同行、狀態換行縮排；日立除濕機照真實狀態顯示，不誤報離線",
+  "version": "1.4.5",
+  "notes": "HA 自動化列出與開關、窗簾空調掃地批次、放假跳過區間、家裡狀況顯示自動化狀態",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.4-linux-arm64.zip",
-      "sha256": "76276970dfdf04584cc8d698e2c8dc4f6f60eaa18f65e248a88fe8edfc13fb6a",
-      "size": 2799328,
-      "signature": "V20sFf9edCKoY+aqSFbZm0fnfc+bFviCThJ1RA2K54DSM9LUQoPwnD0oXyCVfrPC2X7xZfoh9MPVwtsTcLQNAA=="
+      "file": "butler-v1.4.5-linux-arm64.zip",
+      "sha256": "0abfd229fc128499f8dd578319c45c63e3a08762a1bdd5bd6dd1ade2e4cd52ef",
+      "size": 2939105,
+      "signature": "YwzDhUDmO064CJjY+q/TLbcGf3TDzUt0myy3TpBd5YEw7JLEsLY3H7lcddHPT9tkj5EdmC1IxYsoufAkdLISDQ=="
     },
     "windows": {
-      "file": "butler-v1.4.4-windows.zip",
-      "sha256": "86082a58c801673bad2ab5ee0eaa4dbbc5b897f2a55bd41fc2ebdd0faa10b6c3",
-      "size": 3100811,
-      "signature": "+QhfAhmJma+LrWdkPefr3VYKoKD4UPPOxXmCWU7q7xDwSrlE/nClrlmBFJkUEnlwl7LbKgVRTqJ/pL10WCmQDg=="
+      "file": "butler-v1.4.5-windows.zip",
+      "sha256": "5cc28459852a795e1e3b32744c3ebfaab71c669d914eee45231f3030fb6fae72",
+      "size": 3273656,
+      "signature": "D2znjZ5HUVQH0Pl+tq/3aqKow6lg/3gUJtmc1ifK55E9Wi6+9RpKa2BMJSOV5Yfbkg9s3SRu0SHCM+LYEQHoCg=="
     }
   }
 }
