@@ -1,18 +1,18 @@
 {
-  "version": "1.4.10",
-  "notes": "圖文選單換新圖：深藍底金色細線四格圖標，小幫手更新後自動重建選單換圖一次",
+  "version": "1.4.11",
+  "notes": "放假客廳06:30與女兒房窗簾照常開，放假組只剩主臥/關空調/掃地3條",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.10-linux-arm64.zip",
-      "sha256": "cdcab862683c676c1876d7927498a39dd50ad77a423196d005dfd859286c6234",
-      "size": 3682133,
-      "signature": "LbK1iEcl8z5cW2cmRSbVUdftm5EgQIrSFhlbYY+SasOl6NulYmlQcNXXeSneanFGdkhPwQVaLP/6BPcKjuNNAg=="
+      "file": "butler-v1.4.11-linux-arm64.zip",
+      "sha256": "663c5baf4d505b4ceedc4f7a325026dea68755b118c53607b6a07c226666392a",
+      "size": 3263104,
+      "signature": "GxNzQjfFtR0OXHxajLzK4rAJWostiXgENqy9Qnv6HoFgeZppzhkN28SRIGqwXxGklkLiWOzCZUnXPHEB+aSxCw=="
     },
     "windows": {
-      "file": "butler-v1.4.10-windows.zip",
-      "sha256": "819db47b2950a42fe571b838a8da26b5973d7eb78976eb2bd7e57ba22973545a",
-      "size": 4140249,
-      "signature": "qo4SOePnUrIb0Z/Bjntc+CbBWvyS+6AkE10+AGoYsi1yxMJG8FVaw/1qq2VcEpDvftqovBQ5fS01ja5XnZF6Aw=="
+      "file": "butler-v1.4.11-windows.zip",
+      "sha256": "1ffc38b11eaa5abf3a1df58be5f6726b6bccb9c31de03550fe7e3802bea978d1",
+      "size": 3600742,
+      "signature": "fDvT7iggRfFuZyjye5llNdp0OKfaZnLw1rpSHcUtwvvoipkKKJ7ygT3sh8pHZFYV4/+PQQot69sUloPFY08nCA=="
     }
   }
 }
