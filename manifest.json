@@ -1,18 +1,18 @@
 {
-  "version": "1.4.17",
-  "notes": "LINE傳「檢查更新」或「更新小幫手」立刻檢查更新，有新版下載更新重啟並回報新版號，沒新版回已是最新",
+  "version": "1.4.19",
+  "notes": "全指令排查：否定句不誤觸（不要開/別關）、洗衣乾衣聽得懂查狀態、窗簾拉上、電視分客廳餐桌、除濕機只回除濕機、關場景不反執行、溫度調高調低、幫助版本休假說法",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.17-linux-arm64.zip",
-      "sha256": "880bccf6bd0601a2dd34250892d9491805fdfa6d551f93ab84b415bc2278acc4",
-      "size": 3313510,
-      "signature": "gQadmgLGUAcaWMtQhp39+C8OmADnCQLxb8Bd91pXVt9nak5ASqgAYgQubByrVe5g/Xr71SGnCN1rSO0UcNJXAw=="
+      "file": "butler-v1.4.19-linux-arm64.zip",
+      "sha256": "551b76e62bcaa6b595829fcb4e302ac2ff36add10c767beb83e6871cc61bcb49",
+      "size": 3735215,
+      "signature": "alc3x5uWTTtB7+ELKoIXb51HoBDPAIxNjUuJ7qsI4EUsloM8HwPlFGV0M0ILALsXl3fvDj3SWvY6fCATYFb6DA=="
     },
     "windows": {
-      "file": "butler-v1.4.17-windows.zip",
-      "sha256": "6bab9d5bc64819c6f4a83481e735079be6372d77548d741180b4ca64fa4a3b09",
-      "size": 3653638,
-      "signature": "PaBRRSiXzRqFQMZTHt2tQV1GsXFx9M35qZ6ThFgDi+NSr8SX3Ct8QHEpPwS8SaQraLCcgk2/ht16kl5dEROpDw=="
+      "file": "butler-v1.4.19-windows.zip",
+      "sha256": "d73b935f26e3cac9954a16bf36b074c9a0a9ddbd6a37134bd92d695a46b3be9f",
+      "size": 4203769,
+      "signature": "KoluECHFDZhSZtK6FjDPjOM4fHOJ17eTnp2ARpWDe22Lp5yhWkGCcg3FRd0WwrlJXYb2gNOQM9H83TkKxoEdDA=="
     }
   }
 }
