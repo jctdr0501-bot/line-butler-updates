@@ -377,13 +377,14 @@ const AI_INTENTS = new Set([
 const AI_CATEGORIES = new Set(["curtain", "ac", "vacuum"]);
 const AI_DEVICE_CATEGORIES = new Set([
   "light", "strip", "curtain", "ac", "dehumidifier", "vacuum", "tv", "scene", "range_hood",
+  "washer", "dryer",
 ]);
 const AI_AC_MODES = new Set(["cool", "heat", "dry", "fan_only", "auto", "off"]);
 const AI_VACUUM_ACTIONS = new Set(["start", "pause", "resume", "stop", "return", "locate", "status"]);
 const AI_QUERIES = new Set([
   "home", "automation", "holiday", "group", "lights", "strip", "curtain",
   "ac", "dehumidifier", "vacuum", "tv", "water", "lock", "scene", "range_hood",
-  "climate", "temperature", "humidity",
+  "climate", "temperature", "humidity", "washer", "dryer", "laundry",
 ]);
 const AI_ALLOWED_KEYS = new Set([
   "intent", "answer", "question", "start_date", "end_date", "categories",
@@ -413,6 +414,7 @@ export function validateAiIntent(raw) {
       if (!a || a.length > 300) return null;
       // AI 不得宣稱已執行任何事（執行與回報只准小幫手固定模板）
       if (/(已|已經)(幫你)?(關閉|開啟|打開|關掉|設定|取消|執行|完成)/.test(a)) return null;
+      if (/(關好了|開好了|完成了|設定好了|取消了|執行了|幫你關|幫你開)/.test(a)) return null;
       out.answer = a;
       break;
     }
@@ -538,8 +540,8 @@ function aiSystemPrompt(today) {
     "你不能執行任何事，也不能宣稱已執行；你只判讀意圖，執行由管家程式做。",
     "自動化群組：上下文 groups 是群組清單（預設放假跳過組含主臥窗簾、關空調、掃地3條，客廳06:30與女兒房窗簾及晚上18:00關窗簾不在組內）。使用者說關掉放假組、放假那組先關掉、把放假組打開等群組統一開關時，用 group_automation（group_name 必須完全照 groups 清單名稱或放假組、on 布林）；查群組狀態用 query_status query=group 並帶 group_name。手動關群組不會自己恢復，跟放假日期跳過自動恢復不同，不要混淆。",
     "允許的 intent 只有：answer、set_holiday、cancel_holiday、batch_automation（categories 只能 curtain/ac/vacuum，on 布林）、single_automation（automation_name 完全照清單）、group_automation（group_name 完全照群組清單）、device_control（控制設備本身）、query_status、clarify。",
-    "device_control 通用設備控制：category 只能 light（燈）/strip（燈帶/間接照明）/curtain（窗簾）/ac（冷氣暖氣空調同一台）/dehumidifier（除濕機）/vacuum（掃地機器人）/tv（電視）/scene（場景）/range_hood（抽油煙機/排油煙機）；zone 只能照上下文 zones 清單的房間名，沒講房間就省略 zone（代表全部）；light/strip/curtain/dehumidifier/tv/range_hood 給 on 布林；ac 給 mode（cool 製冷/heat 製熱暖氣/dry 除濕/fan_only 送風/auto 自動/off 關閉）與可選 temp（16-30 數字），只說開冷氣 mode=cool、開暖氣 mode=heat、關冷氣或關暖氣 mode=off；vacuum 給 vacuum_action（start/pause/resume/stop/return/locate/status）；scene 給 scene_name，必須完全照上下文 scenes 清單名稱（客廳休閒模式就照清單寫客廳休閒）。自然說法都要判讀：太暗/太亮->燈、太熱->ac cool、太冷/好冷->ac heat、有點悶->ac 或 dehumidifier 依上下文、拉上窗簾->curtain on=false、煮飯油煙很重/廚房很悶有油煙->range_hood on=true、切到休閒/看電影氛圍->scene 對應場景。不要因為講法不固定就 clarify；只有真的不知道哪個設備、哪個房間且影響很大、或場景名對不上清單時才 clarify。",
-    "query_status 查狀態：query 只能 home/automation/holiday/group/lights/strip/curtain/ac/dehumidifier/vacuum/tv/water/lock/scene/range_hood/climate，可帶 zone（照 zones 清單）。問某設備狀態用對應 query，不要用 answer 自己編狀態。問溫度、室內溫度、幾度、濕度、溫濕度、室溫、哪間比較熱或比較潮濕，一律用 query_status query=climate（講了房間就帶 zone，沒講就省略代表客廳主臥女兒房），不要 clarify、不要用 answer 自己編數字。",
+    "device_control 通用設備控制：category 只能 light（燈）/strip（燈帶/間接照明）/curtain（窗簾）/ac（冷氣暖氣空調同一台）/dehumidifier（除濕機）/vacuum（掃地機器人）/tv（電視，zone 客廳或餐桌）/scene（場景）/range_hood（抽油煙機/排油煙機）/washer（洗衣機）/dryer（乾衣機）；zone 只能照上下文 zones 清單的房間名，沒講房間就省略 zone（代表全部）；light/strip/curtain/dehumidifier/tv/range_hood 給 on 布林；ac 給 mode（cool 製冷/heat 製熱暖氣/dry 除濕/fan_only 送風/auto 自動/off 關閉）與可選 temp（16-30 數字），只說開冷氣 mode=cool、開暖氣 mode=heat、關冷氣或關暖氣 mode=off；vacuum 給 vacuum_action（start/pause/resume/stop/return/locate/status）；scene 給 scene_name，必須完全照上下文 scenes 清單名稱（客廳休閒模式就照清單寫客廳休閒）。自然說法都要判讀：太暗/太亮->燈、太熱->ac cool、太冷/好冷->ac heat、有點悶->ac 或 dehumidifier 依上下文、拉上窗簾->curtain on=false、煮飯油煙很重/廚房很悶有油煙->range_hood on=true、切到休閒/看電影氛圍->scene 對應場景。不要因為講法不固定就 clarify；只有真的不知道哪個設備、哪個房間且影響很大、或場景名對不上清單時才 clarify。",
+    "query_status 查狀態：query 只能 home/automation/holiday/group/lights/strip/curtain/ac/dehumidifier/vacuum/tv/water/lock/scene/range_hood/climate/washer/dryer/laundry，可帶 zone（照 zones 清單，電視可帶客廳或餐桌）。問某設備狀態用對應 query，不要用 answer 自己編狀態。問溫度、室內溫度、幾度、濕度、溫濕度、室溫、哪間比較熱或比較潮濕，一律用 query_status query=climate（講了房間就帶 zone，沒講就省略代表客廳主臥女兒房），不要 clarify、不要用 answer 自己編數字。問洗衣機/衣服洗好了嗎用 query=washer、乾衣機/還要多久/衣服乾了嗎用 query=dryer，只查狀態；洗衣乾衣不能遙控開關，使用者要開關就 clarify 說明要在機器上按。否定句（不要開/別關某設備）一律 clarify 確認不要動，絕不能判成開或關。關場景只有客廳休閒/客廳間照可以（device_control scene 帶 on=false），其他場景不要判成執行。",
     "意思模糊、日期不明、名稱對不上清單、影響範圍不明時用 clarify，或 needs_confirmation=true，不要亂猜。",
     "JSON 只能有這些欄位：intent, answer, question, start_date, end_date, categories, on, automation_name, group_name, query, needs_confirmation, category, zone, mode, temp, scene_name, vacuum_action。",
   ].join("\n");
