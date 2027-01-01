@@ -1,18 +1,18 @@
 {
-  "version": "1.4.13",
-  "notes": "即時性：長輪詢指令進來立刻領（需部署Worker）、掃地回讀等15秒一變就回、抽油煙機開關通用",
+  "version": "1.4.14",
+  "notes": "洗衣完成誤報修復：洗好訊號持續5分鐘才推播，中途回到洗衣中/訊號中斷/檢查中斷都重新計時",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.13-linux-arm64.zip",
-      "sha256": "08a51f938435fcf1b88bfd5688f374a8f48aec39079253f5170159a6bf2290ee",
-      "size": 3743173,
-      "signature": "BylZ6k632c06i+L04osiHay4B/af0HPUKfaNRw1nm78DnlYrupYw7vX6+xAc02V+aWSamiRsaP1H8MYp8Tw6BA=="
+      "file": "butler-v1.4.14-linux-arm64.zip",
+      "sha256": "526c5df0613404b52f28b6058c5f22053761d8e284b005370b71afaf030b69c4",
+      "size": 3306581,
+      "signature": "dK8UFN5ovIqNiwa5hGqlKtSrbMeADkaib4oAw3YV1SymjLpAt+efm6aENvJy+1hi+j2ems4+S6Vb21TVwLXDBw=="
     },
     "windows": {
-      "file": "butler-v1.4.13-windows.zip",
-      "sha256": "6aa0a4e14382ecb55e4f6426b8c5249738366dc2ddf279e1cdf636a3d736fe1c",
-      "size": 4192345,
-      "signature": "JaX2owZecrbttz5PnYN5UgCtc3eKA5bIgmwlDKIY40h/yA6PYqdPeplrFXmb6trraKF7sMoWFYpgpUwQmd7TBw=="
+      "file": "butler-v1.4.14-windows.zip",
+      "sha256": "d88e2358d3a3c144e1a90b89b5bed344137b82325615c3c8b0ba98ab5d403e53",
+      "size": 3646098,
+      "signature": "G9qKEFJL3XAr4RNqgCq6qlFWo6+mFpwgWpJczY5HaBn4G+8xxkmNQpkRa5eTEMDXhKofP/4HQ5ZMcPRK0RGrBQ=="
     }
   }
 }
