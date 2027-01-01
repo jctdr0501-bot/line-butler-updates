@@ -1,18 +1,18 @@
 {
-  "version": "1.4.6",
-  "notes": "LINE 四格選單（自動化狀態）、狀態寫明關閉哪幾條與恢復日、手動關閉不自動恢復、放假只跳開窗簾/關空調/掃地、AI 腦聽懂自然說法（免費額度）",
+  "version": "1.4.7",
+  "notes": "自動化狀態排版整理：一條一行、窗簾/空調/掃地分組、時間排序、放假行在標題下、關閉另開一段；批次與單條查詢同格式",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.6-linux-arm64.zip",
-      "sha256": "6ce60068f8ed12817f6bc1668c6f24e70c9ffcfc01d9ae38c67f505fefb81954",
-      "size": 3006090,
-      "signature": "+HGaF9wJ3xAcT38WkunbrmzB0anyAtJxB5LlqfyVBCcO1L38Y3ZwsUR1KDyPHnZmT14JhT7JG7Fvmy9Wya9OCw=="
+      "file": "butler-v1.4.7-linux-arm64.zip",
+      "sha256": "3a4c0a328f754a356078a52644d54486aa52f6725ce1e1e62fbf288cb680a946",
+      "size": 3008288,
+      "signature": "MkgZabl6TGoAqp52E4uD1iJ+BZ/CeRQth6U0yeAhbsc2xoEABlVbaHgYqOVg+8QIBQKqvADUhjFECejRuVAYAw=="
     },
     "windows": {
-      "file": "butler-v1.4.6-windows.zip",
-      "sha256": "c9bb92444fda975b2e121a7112452f9cb9a2c17255b16ad16415181e53326562",
-      "size": 3340576,
-      "signature": "WfV4f+UJ3qcdAZ4cogXLwmM0VW8pvtUFHPYyAWBtc6dIdqwTbyrvETml2dZKbYrQP7QBOuD2LCqPD4fl9e6WBA=="
+      "file": "butler-v1.4.7-windows.zip",
+      "sha256": "0e5968299a0f48906d753f4bfe69e6a6cb51ef60ee01ce22ee1bbcda97eddfbf",
+      "size": 3344215,
+      "signature": "b1U0eHtxEO6c5Fuvvfr8+E2JYGL+VqmM/jI79KtBYel54gsH+qvbv4YUYbFG0GPcjYZi2swCWlLHYBjtOmMYDw=="
     }
   }
 }
