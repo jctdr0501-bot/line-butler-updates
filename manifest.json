@@ -1,18 +1,18 @@
 {
-  "version": "1.4.14",
-  "notes": "洗衣完成誤報修復：洗好訊號持續5分鐘才推播，中途回到洗衣中/訊號中斷/檢查中斷都重新計時",
+  "version": "1.4.15",
+  "notes": "自動更新檢查間隔由6小時改為10分鐘，新版更快更新",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.14-linux-arm64.zip",
-      "sha256": "526c5df0613404b52f28b6058c5f22053761d8e284b005370b71afaf030b69c4",
-      "size": 3306581,
-      "signature": "dK8UFN5ovIqNiwa5hGqlKtSrbMeADkaib4oAw3YV1SymjLpAt+efm6aENvJy+1hi+j2ems4+S6Vb21TVwLXDBw=="
+      "file": "butler-v1.4.15-linux-arm64.zip",
+      "sha256": "bd9798dfde041f0228cc940d1f93fd9f8746d12d7c5f300933fbefce9d80cbae",
+      "size": 3724610,
+      "signature": "GVo2Z+4Zg/7wPFVJijmpM5am/PuDoZa808qUIQsi9aT+5MtNyYrj21MIzTMeGRaIY4Gc47xV3f7YFUj5nIADDg=="
     },
     "windows": {
-      "file": "butler-v1.4.14-windows.zip",
-      "sha256": "d88e2358d3a3c144e1a90b89b5bed344137b82325615c3c8b0ba98ab5d403e53",
-      "size": 3646098,
-      "signature": "G9qKEFJL3XAr4RNqgCq6qlFWo6+mFpwgWpJczY5HaBn4G+8xxkmNQpkRa5eTEMDXhKofP/4HQ5ZMcPRK0RGrBQ=="
+      "file": "butler-v1.4.15-windows.zip",
+      "sha256": "cf0e67a18329b0e17c107b8bb6cd96b8eb66d50462fd1828096f1e250a6731b8",
+      "size": 4189639,
+      "signature": "+hhckq2+1IHddJHEcLBq0qEMR5RQuXgGMQYNVeITzUT7vncPE4L3/11KsS7KP9AmKyF0co4neBBYFhOGdDOHBQ=="
     }
   }
 }
