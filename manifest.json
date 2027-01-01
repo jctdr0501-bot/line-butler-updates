@@ -1,18 +1,18 @@
 {
-  "version": "1.4.7",
-  "notes": "自動化狀態排版整理：一條一行、窗簾/空調/掃地分組、時間排序、放假行在標題下、關閉另開一段；批次與單條查詢同格式",
+  "version": "1.4.9",
+  "notes": "自動化群組開關：預設放假跳過組6條統一開關（晚上關窗簾不動），LINE關掉/打開放假組與自然說法，AI群組意圖，自動化狀態加群組摘要；手動關群組不會自己恢復",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.7-linux-arm64.zip",
-      "sha256": "3a4c0a328f754a356078a52644d54486aa52f6725ce1e1e62fbf288cb680a946",
-      "size": 3008288,
-      "signature": "MkgZabl6TGoAqp52E4uD1iJ+BZ/CeRQth6U0yeAhbsc2xoEABlVbaHgYqOVg+8QIBQKqvADUhjFECejRuVAYAw=="
+      "file": "butler-v1.4.9-linux-arm64.zip",
+      "sha256": "19f6e7679593e847344e047b74f8a8073ba2558703f5bdc42ec54e2fb72c4055",
+      "size": 3455954,
+      "signature": "0PnRVY457qIj1gOVzw18zWvDTvbywGwuAEWKVcHtomnJ0KqL/XlItaa5XPIej1gM65iTPHG6AWjcYL5v2QKuDg=="
     },
     "windows": {
-      "file": "butler-v1.4.7-windows.zip",
-      "sha256": "0e5968299a0f48906d753f4bfe69e6a6cb51ef60ee01ce22ee1bbcda97eddfbf",
-      "size": 3344215,
-      "signature": "b1U0eHtxEO6c5Fuvvfr8+E2JYGL+VqmM/jI79KtBYel54gsH+qvbv4YUYbFG0GPcjYZi2swCWlLHYBjtOmMYDw=="
+      "file": "butler-v1.4.9-windows.zip",
+      "sha256": "fdeccb478e2b7f481c17d4313247a26f48b695dd105cbed9888511fe0c0c7bb2",
+      "size": 3915483,
+      "signature": "b9SOrZXnvUQVKsiNbL+Q5Bd42vNRsfohgdX+VhYk044s9GYmivUrplKRRS8WOMKaxaInyGpS+IWZ+wKyI1c3BQ=="
     }
   }
 }
