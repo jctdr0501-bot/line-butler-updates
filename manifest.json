@@ -1,18 +1,18 @@
 {
-  "version": "1.4.16",
-  "notes": "洗衣完成持續時間由5分鐘改為3分鐘",
+  "version": "1.4.17",
+  "notes": "LINE傳「檢查更新」或「更新小幫手」立刻檢查更新，有新版下載更新重啟並回報新版號，沒新版回已是最新",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.16-linux-arm64.zip",
-      "sha256": "b30e837a531d74dbaf04538668c1d736b612ac894e87a3e9e5b5422cb17aff5d",
-      "size": 6131816,
-      "signature": "6F1OX4/KfQVptPToYfsjMNZ3kNZrAMcHsHO1TC7f0gTIcayvRVYMAwf4mvo6sIB/ssn5rpfWqL1aJyKlHnX8DA=="
+      "file": "butler-v1.4.17-linux-arm64.zip",
+      "sha256": "880bccf6bd0601a2dd34250892d9491805fdfa6d551f93ab84b415bc2278acc4",
+      "size": 3313510,
+      "signature": "gQadmgLGUAcaWMtQhp39+C8OmADnCQLxb8Bd91pXVt9nak5ASqgAYgQubByrVe5g/Xr71SGnCN1rSO0UcNJXAw=="
     },
     "windows": {
-      "file": "butler-v1.4.16-windows.zip",
-      "sha256": "be7ee9d69e79af668dfcb57141351f3853525f32eb779520a0e30eea2116e995",
-      "size": 6622206,
-      "signature": "ksz/NDF3+jpqXEl04q7cqXev2vwJywlFsYYSA1Z3LZCsCvx5XsCcC+3WEGW9j+pjUpx4mT7f2MF8TJWAwo0RDQ=="
+      "file": "butler-v1.4.17-windows.zip",
+      "sha256": "6bab9d5bc64819c6f4a83481e735079be6372d77548d741180b4ca64fa4a3b09",
+      "size": 3653638,
+      "signature": "PaBRRSiXzRqFQMZTHt2tQV1GsXFx9M35qZ6ThFgDi+NSr8SX3Ct8QHEpPwS8SaQraLCcgk2/ht16kl5dEROpDw=="
     }
   }
 }
