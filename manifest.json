@@ -1,18 +1,18 @@
 {
-  "version": "1.4.23",
-  "notes": "管家腦換Gemini優先（失敗自動退GLM）、自然說法先交AI理解不再被固定指令擋住、管家版本顯示AI腦狀態；固定指令與不能解鎖限制不變",
+  "version": "1.4.24",
+  "notes": "四格圖文選單第二格改離家模式（點了先確認，回確認離家才執行全屋關燈、不關客廳除濕）；全屋關燈打字指令保留",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.23-linux-arm64.zip",
-      "sha256": "51bf9ba0a3ee0a56d7dde39685dd414ecb79b3353911cfb4be4088e97d1e673c",
-      "size": 3327270,
-      "signature": "H/klM7PkJAtrOYsX8H7NOvoFFyX8PDxN/1nn7U2S/HwgPMcS0RQmYjEe9QyJYpsWONr16wM96+ljH2scjKmZCg=="
+      "file": "butler-v1.4.24-linux-arm64.zip",
+      "sha256": "97b2156f9516baec6b95cac136e2b135dcab9eb9275a118e6930f5736a3c2c0c",
+      "size": 3301892,
+      "signature": "Cbh6C7yia3Qgcxf9JVsivJeczidVOQyffHOLSr7If3YVcIX80oIP1MP6BEtHIktpNcDOY4fUQOmf0OkAifVPBg=="
     },
     "windows": {
-      "file": "butler-v1.4.23-windows.zip",
-      "sha256": "3458b874bdfbd3be4ccd9a67bf6c626954a1477ab991b131e6c0b0228874b43f",
-      "size": 3667229,
-      "signature": "atNAnHHDSgBKYgEim3WEgi2/tqZlkjQFe2HbAn1GlxvU8+aWT/EPzwvQ5wqUP41MWi+vdR+VoLWR/rxUMyZQBw=="
+      "file": "butler-v1.4.24-windows.zip",
+      "sha256": "889d6fdd42590e0017d9fb5275fdbbbabbab9dd4ff59482e99c552c0a993333d",
+      "size": 3642079,
+      "signature": "JSOGxEBjUrm2hNVBXtiuy4Inht4bjSmBKZj0GfOVdSWa/I5ELSaOLc9KGV6FKDNql3R5i8FNmeI5gH+zRnhjCw=="
     }
   }
 }
