@@ -1,18 +1,18 @@
 {
-  "version": "1.4.19",
-  "notes": "全指令排查：否定句不誤觸（不要開/別關）、洗衣乾衣聽得懂查狀態、窗簾拉上、電視分客廳餐桌、除濕機只回除濕機、關場景不反執行、溫度調高調低、幫助版本休假說法",
+  "version": "1.4.21",
+  "notes": "家裡狀況窗簾吸附顯示：1%以下只寫關著、99%以上只寫開著，中間才寫百分比；含空調沒指定模式還原上次模式不擅自製冷",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.19-linux-arm64.zip",
-      "sha256": "551b76e62bcaa6b595829fcb4e302ac2ff36add10c767beb83e6871cc61bcb49",
-      "size": 3735215,
-      "signature": "alc3x5uWTTtB7+ELKoIXb51HoBDPAIxNjUuJ7qsI4EUsloM8HwPlFGV0M0ILALsXl3fvDj3SWvY6fCATYFb6DA=="
+      "file": "butler-v1.4.21-linux-arm64.zip",
+      "sha256": "575b8b53a030e64bebc5186475d5dd245407d17b5507eb68a1350918aa9c6cc5",
+      "size": 3735988,
+      "signature": "xkDDFzXltbrdEw1VM+aQWGvlxeKe6kveE6zCXRK/miHc88deGq/orTt92Lz++fue1ugrB9yPcrzTp+cW1rcuBw=="
     },
     "windows": {
-      "file": "butler-v1.4.19-windows.zip",
-      "sha256": "d73b935f26e3cac9954a16bf36b074c9a0a9ddbd6a37134bd92d695a46b3be9f",
-      "size": 4203769,
-      "signature": "KoluECHFDZhSZtK6FjDPjOM4fHOJ17eTnp2ARpWDe22Lp5yhWkGCcg3FRd0WwrlJXYb2gNOQM9H83TkKxoEdDA=="
+      "file": "butler-v1.4.21-windows.zip",
+      "sha256": "155cdfe02018854b9b3bee7856e51b74d77b4c760f003436b1eaf603f02f3f3c",
+      "size": 4214664,
+      "signature": "D9+HMGLCtA/jElyZa3MwLs3pIiSBB3984oYPdZ8woG5xeodrsEo5X4ZBeadPI+I1S4WpB2PZEfJ1w4GY8+ASAA=="
     }
   }
 }
