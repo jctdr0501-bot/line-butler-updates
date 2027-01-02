@@ -1,18 +1,18 @@
 {
-  "version": "1.4.24",
-  "notes": "四格圖文選單第二格改離家模式（點了先確認，回確認離家才執行全屋關燈、不關客廳除濕）；全屋關燈打字指令保留",
+  "version": "1.4.25",
+  "notes": "修離家模式回確認沒執行：離家後回確認或確定就執行全屋關燈、不關客廳除濕",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.24-linux-arm64.zip",
-      "sha256": "97b2156f9516baec6b95cac136e2b135dcab9eb9275a118e6930f5736a3c2c0c",
-      "size": 3301892,
-      "signature": "Cbh6C7yia3Qgcxf9JVsivJeczidVOQyffHOLSr7If3YVcIX80oIP1MP6BEtHIktpNcDOY4fUQOmf0OkAifVPBg=="
+      "file": "butler-v1.4.25-linux-arm64.zip",
+      "sha256": "2c168f099e99da588b4e36d793b420c5e484122809775db2db31014897d4b4a8",
+      "size": 3302716,
+      "signature": "aBVQbV1VbOgvSsUWtD3BI34bha0Y1WDms02Q0NFTs/KdsLwK5eIlpBkKhHBAFrnwYhuyfpJv5WE37erOVtHgCw=="
     },
     "windows": {
-      "file": "butler-v1.4.24-windows.zip",
-      "sha256": "889d6fdd42590e0017d9fb5275fdbbbabbab9dd4ff59482e99c552c0a993333d",
-      "size": 3642079,
-      "signature": "JSOGxEBjUrm2hNVBXtiuy4Inht4bjSmBKZj0GfOVdSWa/I5ELSaOLc9KGV6FKDNql3R5i8FNmeI5gH+zRnhjCw=="
+      "file": "butler-v1.4.25-windows.zip",
+      "sha256": "ca3d20509fa3bf0ffaa3dd2802a8bf3bcaf5f839cc994558d00f0fd24c57e6b9",
+      "size": 3642492,
+      "signature": "hF3xRoEXer6Bt9Km9lKN85QEtTsnGHcUHZjtqxtWnPyUQP1/367IGb3z39EHhHkhA8NWZrgJUouCM9EFi0opCg=="
     }
   }
 }
