@@ -1,18 +1,18 @@
 {
-  "version": "1.4.26",
-  "notes": "離家模式加掃地清掃；全屋關燈與離家都不關玄關嵌燈與客廳除濕，單獨講玄關燈關仍可關",
+  "version": "1.4.27",
+  "notes": "大門沒關（開著）超過1分鐘，LINE通知並附餐廳Aqara攝影機照片；門闔上沒上鎖不拍照，每次開門不拍，關好重置",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.26-linux-arm64.zip",
-      "sha256": "4f40bbe132922bcd5f690d8e4c6a65f7306e1818df2e710d58e3e15ca717e341",
-      "size": 3302697,
-      "signature": "60VgENmmdZ+7SJ/7hvg6BQLUy2+oosm2SnoE2BXxE2OgZTPAiy8tsLrfRCzCDb9gqMhKSrq8uX94G4VuoR0gAQ=="
+      "file": "butler-v1.4.27-linux-arm64.zip",
+      "sha256": "4e1b4e0f4c88e134e938292fe5fae3ea4d451a6743bd092cde47e82e01ab8e16",
+      "size": 3716117,
+      "signature": "wfIUweDo/mAeeUfQYe4+dpFfs4rnVXmgZ2Uv+qWNLWEOys7yjPZ1cx1eaRlNSIwzJ/w71iB5eiJOj2lEC4wvCw=="
     },
     "windows": {
-      "file": "butler-v1.4.26-windows.zip",
-      "sha256": "1acb20951b2cf053105e5d371cc54e94492581fde9d131668bd12bbf9122f6a4",
-      "size": 3642826,
-      "signature": "0x7GVoyod1sZ1nqEQ7+Zsq+r1GA4m1mZsnNLXXk45r21S4wMjzJEZDAluMc1t/v+E0oGGxG/toBrS/VaIAQ2AA=="
+      "file": "butler-v1.4.27-windows.zip",
+      "sha256": "fa10e7140787056dc04979cdf7ad7586be8a1f798998f6d4cfbc1b1c5aba9410",
+      "size": 4190456,
+      "signature": "f+hAscMNlM5sP72LlrqbkdqrC5iqVeObsLy0OJFywAqUiZskPzJTjNGkkrPzSXsxt73XRuZqXbL5IfvMmmnwAg=="
     }
   }
 }
