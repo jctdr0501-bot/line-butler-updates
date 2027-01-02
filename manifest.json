@@ -1,18 +1,18 @@
 {
-  "version": "1.4.22",
-  "notes": "洗衣完成通知加快：功率低於5W持續30秒就通知（與Aqara一致），洗衣確認運轉後每10秒檢查；保留防誤報（須先真的洗衣中滿5分鐘、中途回到洗衣中取消計時、訊號unavailable重置）",
+  "version": "1.4.23",
+  "notes": "管家腦換Gemini優先（失敗自動退GLM）、自然說法先交AI理解不再被固定指令擋住、管家版本顯示AI腦狀態；固定指令與不能解鎖限制不變",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.22-linux-arm64.zip",
-      "sha256": "081ad9e1dcf615cf07def0c33443a737c2f38baf87bb74d4ccede72e84060dd1",
-      "size": 3326378,
-      "signature": "ODBzeCus0or4fq8iuRwvIz/vdHf0rCSDj2vKD5rHblmoDKPfiakO8+C1tyFcFHAJPKLOkSI0InCWC/2gsk8DDw=="
+      "file": "butler-v1.4.23-linux-arm64.zip",
+      "sha256": "51bf9ba0a3ee0a56d7dde39685dd414ecb79b3353911cfb4be4088e97d1e673c",
+      "size": 3327270,
+      "signature": "H/klM7PkJAtrOYsX8H7NOvoFFyX8PDxN/1nn7U2S/HwgPMcS0RQmYjEe9QyJYpsWONr16wM96+ljH2scjKmZCg=="
     },
     "windows": {
-      "file": "butler-v1.4.22-windows.zip",
-      "sha256": "88d41f37c662ccbd685de1231530d146123df1c3ba36fc570bdc4406fdbb696f",
-      "size": 3666709,
-      "signature": "FO9U7m40dLTC0n8i4JW3Nlkcp6lgrsLOmv0iQIKowSMYw0Z0p8C5RTZGrexqTAcSCj/pfwsYre4/fAnZygC3Dw=="
+      "file": "butler-v1.4.23-windows.zip",
+      "sha256": "3458b874bdfbd3be4ccd9a67bf6c626954a1477ab991b131e6c0b0228874b43f",
+      "size": 3667229,
+      "signature": "atNAnHHDSgBKYgEim3WEgi2/tqZlkjQFe2HbAn1GlxvU8+aWT/EPzwvQ5wqUP41MWi+vdR+VoLWR/rxUMyZQBw=="
     }
   }
 }
