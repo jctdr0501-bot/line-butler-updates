@@ -1,18 +1,18 @@
 {
-  "version": "1.4.25",
-  "notes": "修離家模式回確認沒執行：離家後回確認或確定就執行全屋關燈、不關客廳除濕",
+  "version": "1.4.26",
+  "notes": "離家模式加掃地清掃；全屋關燈與離家都不關玄關嵌燈與客廳除濕，單獨講玄關燈關仍可關",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.25-linux-arm64.zip",
-      "sha256": "2c168f099e99da588b4e36d793b420c5e484122809775db2db31014897d4b4a8",
-      "size": 3302716,
-      "signature": "aBVQbV1VbOgvSsUWtD3BI34bha0Y1WDms02Q0NFTs/KdsLwK5eIlpBkKhHBAFrnwYhuyfpJv5WE37erOVtHgCw=="
+      "file": "butler-v1.4.26-linux-arm64.zip",
+      "sha256": "4f40bbe132922bcd5f690d8e4c6a65f7306e1818df2e710d58e3e15ca717e341",
+      "size": 3302697,
+      "signature": "60VgENmmdZ+7SJ/7hvg6BQLUy2+oosm2SnoE2BXxE2OgZTPAiy8tsLrfRCzCDb9gqMhKSrq8uX94G4VuoR0gAQ=="
     },
     "windows": {
-      "file": "butler-v1.4.25-windows.zip",
-      "sha256": "ca3d20509fa3bf0ffaa3dd2802a8bf3bcaf5f839cc994558d00f0fd24c57e6b9",
-      "size": 3642492,
-      "signature": "hF3xRoEXer6Bt9Km9lKN85QEtTsnGHcUHZjtqxtWnPyUQP1/367IGb3z39EHhHkhA8NWZrgJUouCM9EFi0opCg=="
+      "file": "butler-v1.4.26-windows.zip",
+      "sha256": "1acb20951b2cf053105e5d371cc54e94492581fde9d131668bd12bbf9122f6a4",
+      "size": 3642826,
+      "signature": "0x7GVoyod1sZ1nqEQ7+Zsq+r1GA4m1mZsnNLXXk45r21S4wMjzJEZDAluMc1t/v+E0oGGxG/toBrS/VaIAQ2AA=="
     }
   }
 }
