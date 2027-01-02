@@ -1,18 +1,18 @@
 {
-  "version": "1.4.21",
-  "notes": "家裡狀況窗簾吸附顯示：1%以下只寫關著、99%以上只寫開著，中間才寫百分比；含空調沒指定模式還原上次模式不擅自製冷",
+  "version": "1.4.22",
+  "notes": "洗衣完成通知加快：功率低於5W持續30秒就通知（與Aqara一致），洗衣確認運轉後每10秒檢查；保留防誤報（須先真的洗衣中滿5分鐘、中途回到洗衣中取消計時、訊號unavailable重置）",
   "platforms": {
     "linux": {
-      "file": "butler-v1.4.21-linux-arm64.zip",
-      "sha256": "575b8b53a030e64bebc5186475d5dd245407d17b5507eb68a1350918aa9c6cc5",
-      "size": 3735988,
-      "signature": "xkDDFzXltbrdEw1VM+aQWGvlxeKe6kveE6zCXRK/miHc88deGq/orTt92Lz++fue1ugrB9yPcrzTp+cW1rcuBw=="
+      "file": "butler-v1.4.22-linux-arm64.zip",
+      "sha256": "081ad9e1dcf615cf07def0c33443a737c2f38baf87bb74d4ccede72e84060dd1",
+      "size": 3326378,
+      "signature": "ODBzeCus0or4fq8iuRwvIz/vdHf0rCSDj2vKD5rHblmoDKPfiakO8+C1tyFcFHAJPKLOkSI0InCWC/2gsk8DDw=="
     },
     "windows": {
-      "file": "butler-v1.4.21-windows.zip",
-      "sha256": "155cdfe02018854b9b3bee7856e51b74d77b4c760f003436b1eaf603f02f3f3c",
-      "size": 4214664,
-      "signature": "D9+HMGLCtA/jElyZa3MwLs3pIiSBB3984oYPdZ8woG5xeodrsEo5X4ZBeadPI+I1S4WpB2PZEfJ1w4GY8+ASAA=="
+      "file": "butler-v1.4.22-windows.zip",
+      "sha256": "88d41f37c662ccbd685de1231530d146123df1c3ba36fc570bdc4406fdbb696f",
+      "size": 3666709,
+      "signature": "FO9U7m40dLTC0n8i4JW3Nlkcp6lgrsLOmv0iQIKowSMYw0Z0p8C5RTZGrexqTAcSCj/pfwsYre4/fAnZygC3Dw=="
     }
   }
 }
